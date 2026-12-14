@@ -1,6 +1,6 @@
 # Tessera Keyboard speech packs
 
-Speech packs for **Tessera Keyboard**'s on-phone speak to type. The keyboard has no internet permission, so it can't download anything by itself. You download a pack here in your browser, then add it in the keyboard: **Settings → Speech engine → Add a speech pack**, and pick the file.
+Speech packs for **Tessera Keyboard**'s on-phone speak to type (in testing). The keyboard has no internet permission, so it can't download anything by itself. You download a pack here in your browser, then add it in the keyboard's Speech engine settings by picking the file.
 
 Everything runs on your phone. Nothing you say leaves it.
 
@@ -19,7 +19,7 @@ Download them from the [latest release](../../releases/latest).
 
 ## Check the file (optional)
 
-The keyboard checks a pack when you add it. To check it yourself, compare the file's SHA-256 with this list:
+To make sure a download is whole and unchanged, compare the file's SHA-256 with this list:
 
 ```
 addf44b8b3c6223ccbf40ed02bd136c777037468a974b94b7da58612fb2bfd80  TesseraSpeechPack-en-4-small.zip
