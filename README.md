@@ -1,19 +1,21 @@
 # Tessera Keyboard speech packs
 
-Speech packs for **Tessera Keyboard**'s on-phone speak to type (in testing). The keyboard has no internet permission, so it can't download anything by itself. You download a pack here in your browser, then add it in the keyboard's Speech engine settings by picking the file.
+Speech packs for **Tessera Keyboard**'s on-phone speak to type.
+
+**From Tessera Keyboard 0.9.52, speech is built in.** The small model comes inside the keyboard, so speak to type works on the phone right after install, with nothing to download. You only need this page if you want the optional **big pack**.
+
+The keyboard has no internet permission, so it can't download anything by itself. You download a pack here in your browser, then add it in the keyboard: Settings → Speak to type → Speech engine → Add the file. The keyboard checks the file before using it.
 
 Everything runs on your phone. Nothing you say leaves it.
 
 ## Which pack?
 
-Most people need only the **small pack**.
-
 | Pack | File | Size | What it is for |
 |---|---|---|---|
-| **Small (start here)** | `TesseraSpeechPack-en-4-small.zip` | 137 MB | English. Live words and the tidy, in one download. Works by itself. |
-| Big | `TesseraSpeechPack-en-3-tidy.zip` | 661 MB | English. The most exact tidy. Needs a phone with lots of memory. Add pack 1 too. |
-| Pack 1 | `TesseraSpeechPack-en-1.zip` | 52 MB | English. Fast live words, punctuation, voice detector. |
-| Pack 2 | `TesseraSpeechPack-en-2-second-pass.zip` | 132 MB | English. An older second pass. Most people can skip it. |
+| **Big (optional)** | `TesseraSpeechPack-en-3-tidy.zip` | 661 MB | English. The most exact tidy. Needs a phone with lots of memory. Works with the built-in model; no other pack needed. |
+| Small | `TesseraSpeechPack-en-4-small.zip` | 137 MB | English. The same model that is built into the keyboard from 0.9.52. Kept here for reference; you don't need to add it. |
+| Pack 1 | `TesseraSpeechPack-en-1.zip` | 52 MB | Older. Fast live words and punctuation for the earlier test builds. Most people can skip it. |
+| Pack 2 | `TesseraSpeechPack-en-2-second-pass.zip` | 132 MB | Older. A second pass for the earlier test builds. Most people can skip it. |
 
 Download them from the [latest release](../../releases/latest).
 
@@ -32,9 +34,9 @@ c4ba4d857c6e8325a223a88aba3ac0bbd6f01600f1f4e8b72785af8e8149a170  TesseraSpeechP
 
 These packs hold models made by others, unchanged apart from file names. Each zip has a `LICENSES.txt` with the same notes.
 
-- **NVIDIA Parakeet TDT-CTC 110M** (small pack, pack 2) and **NVIDIA Parakeet TDT 0.6B v2** (big pack): © NVIDIA, [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Sources: [parakeet-tdt_ctc-110m](https://huggingface.co/nvidia/parakeet-tdt_ctc-110m), [parakeet-tdt-0.6b-v2](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2). Converted to ONNX (8-bit) by the [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) project.
+- **NVIDIA Parakeet TDT-CTC 110M** (built into the keyboard, small pack, pack 2) and **NVIDIA Parakeet TDT 0.6B v2** (big pack): © NVIDIA, [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Sources: [parakeet-tdt_ctc-110m](https://huggingface.co/nvidia/parakeet-tdt_ctc-110m), [parakeet-tdt-0.6b-v2](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2). Converted to ONNX (8-bit) by the [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) project.
 - **Streaming Zipformer English 20M** (pack 1): from [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) / icefall, [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 - **Punctuation model** (pack 1): from [Edge-Punct-Casing](https://github.com/frankyoujian/Edge-Punct-Casing) via sherpa-onnx, Apache License 2.0.
-- **Silero VAD** voice detector (small pack, pack 1): [silero-vad](https://github.com/snakers4/silero-vad), MIT License, Copyright (c) 2020-present Silero Team.
+- **Silero VAD** voice detector (built into the keyboard, small pack, pack 1): [silero-vad](https://github.com/snakers4/silero-vad), MIT License, Copyright (c) 2020-present Silero Team.
 
 Tessera is not affiliated with NVIDIA, Silero or the sherpa-onnx project.
